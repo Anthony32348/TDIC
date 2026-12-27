@@ -1,0 +1,15 @@
+/data/
+/results/
+*.dat
+*.edgelist
+*.csv
+*.pdf
+*.zip
+*.npy
+*.txt
+!requirements.txt
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ruff_cache/

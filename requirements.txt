@@ -26,3 +26,4 @@ tqdm==4.67.1
 tzdata==2025.1
 wheel==0.45.1
 xyzservices==2025.1.0
+matplotlib>=3.9,<4
